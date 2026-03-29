@@ -71,7 +71,7 @@ Like the floor, it is required for the first generation test.
 - During generation, it is positioned relative to the **top face of the voxel**
 
 ### Rules for Building It
-- Make the **Z axis point forward**
+- Make the **Y axis point forward**
 - Put the **pivot at the center of the bottom face**
 
 ![BaseWall-en](https://user-images.githubusercontent.com/23472415/221416229-48cd01dd-6c57-43e2-ba5b-2863bd1b58b1.png)
@@ -88,7 +88,7 @@ Even if you eventually want a more open look, it helps to prepare one roof part 
 - It is used to close the top side of rooms and aisles
 
 ### Rules for Building It
-- Make the **Z axis point forward**
+- Make the **Y axis point forward**
 - Use **north-facing wall as 0 degrees, east as 90 degrees, south as 180 degrees, and west as -90 degrees**
 - Put the **pivot at the center of the bottom face**
 - Give it **enough thickness** to prevent physics objects from falling through
@@ -108,7 +108,7 @@ If your dungeon includes vertical movement, this part is required.
 - The slope angle is **22.5 degrees**
 
 ### Rules for Building It
-- Make the **Z axis point forward**
+- Make the **Y axis point forward**
 - Put the **pivot at the center of the bottom face of the first grid cell**
 - Give it **enough thickness** to prevent physics objects from falling through
 
@@ -141,14 +141,14 @@ However, they are not required for the first preview.
 
 ### Pillar
 - Spawned between walls
-- The **Z axis points forward**
+- The **Y axis points forward**
 - The **pivot is at the center of the bottom face**
 
 ![image](https://github.com/user-attachments/assets/a2e9ee9a-2ad1-4b21-a77d-9156b8ad770c)
 
 ### Torch (Pillar Light)
 - Spawned on walls
-- The **Z axis points forward**
+- The **Y axis points forward**
 - The **pivot is at the center of the bottom face**
 
 ### Door
