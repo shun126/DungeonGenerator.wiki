@@ -16,6 +16,8 @@
 ## 見た目を整える
 - [PrepareMeshParts.ja.md](PrepareMeshParts-ja)  
   自前メッシュを使い始めるための入口です。床 / 壁 / 屋根 / スロープの最低限の作り方、向き、原点、確認ポイントを初心者向けに説明します。
+- [StaticMeshFitTool.ja.md](StaticMeshFitTool-ja)  
+  選択した Static Mesh が Dungeon Generator のグリッド寸法に合うか確認し、補正済みコピーを生成する手順です。
 - [UDungeonMeshSetDatabase.ja.md](UDungeonMeshSetDatabase-ja)  
   床・壁・天井・シャンデリアなど、見た目のテーマをまとめて管理します。
 - [FDungeonMeshParts.ja.md](FDungeonMeshParts-ja)  
@@ -65,8 +67,9 @@
   最短手順でダンジョンを 1 つ生成したい場合の入口です。
 - [PrepareMeshParts.ja.md](PrepareMeshParts-ja)  
   自前の床 / 壁 / 屋根 / スロープを作り始めたい場合の入口です。
+- [StaticMeshFitTool.ja.md](StaticMeshFitTool-ja)  
+  作成済み Static Mesh のサイズ確認や、グリッドに合わせたコピー生成を行いたい場合はこちらです。
 - [ADungeonGenerateActor.ja.md](ADungeonGenerateActor-ja)  
   レベルに組み込んでゲーム中に生成したい場合はこちらです。
 - [UDungeonGenerateParameter.ja.md](UDungeonGenerateParameter-ja)  
   Generate parameter で何を設定するかをまとめて確認できます。
-

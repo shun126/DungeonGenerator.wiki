@@ -55,7 +55,7 @@ It is required for both rooms and aisles.
 - Put the **pivot at the center of the surface**
 - Give it **enough thickness** to prevent physics objects from falling through
 
-![BaseFloor-en](https://user-images.githubusercontent.com/23472415/221416052-59fd0cf2-23da-46ef-b47c-6f5f94b3b2a3.png)
+![BaseFloor-en](images/BaseFloor1.png)
 
 ### Common Mistakes
 - The mesh is too thin, so characters or physics objects fall through
@@ -74,7 +74,7 @@ Like the floor, it is required for the first generation test.
 - Make the **Y axis point forward**
 - Put the **pivot at the center of the bottom face**
 
-![BaseWall-en](https://user-images.githubusercontent.com/23472415/221416229-48cd01dd-6c57-43e2-ba5b-2863bd1b58b1.png)
+![BaseWall-en](images/BaseWall1.png)
 
 ### Common Mistakes
 - The pivot is not centered, so the wall clips too far forward or backward
@@ -93,7 +93,7 @@ Even if you eventually want a more open look, it helps to prepare one roof part 
 - Put the **pivot at the center of the bottom face**
 - Give it **enough thickness** to prevent physics objects from falling through
 
-![BaseRoof-en](https://user-images.githubusercontent.com/23472415/221416330-fc8422d9-0c92-453f-bb89-aaee501fc461.png)
+![BaseRoof-en](images/BaseRoof1.png)
 
 ### Common Mistakes
 - The front direction does not match the expected orientation, so patterns or slopes do not line up
@@ -112,7 +112,7 @@ If your dungeon includes vertical movement, this part is required.
 - Put the **pivot at the center of the bottom face of the first grid cell**
 - Give it **enough thickness** to prevent physics objects from falling through
 
-![BaseSlope-en](https://user-images.githubusercontent.com/23472415/221416133-13b2b7bf-67ca-47e7-90e1-7a09d104dccb.png)
+![BaseSlope-en](images/BaseSlope1.png)
 
 ### Common Mistakes
 - Building it as a 1 cell forward / 1 cell up shape, which does not match the expected slope
@@ -127,13 +127,13 @@ If you confirm the minimum setup first, it is much easier to isolate what caused
 When the plugin generates an indoor slope, it can use a separate mesh for the mezzanine floor section.  
 If you add a handrail, build it with the assumption that it is attached on the **Y+ side**.
 
-![image](https://github.com/user-attachments/assets/9a040114-b442-49a3-aff4-99335295d4ca)
+![image](images/BaseFloor2.png)
 
 ### Indoor Stairs and Slopes
 Indoor slopes use a separate mesh from aisle slopes.  
 Because the outer shape is not uniform indoors, it is usually easier to design them with **handrails on both sides**.
 
-![image](https://github.com/user-attachments/assets/7f3ac68a-e390-4784-8a05-1a920cf13e4e)
+![image](images/BaseSlope2.png)
 
 ## 6. Additional Actor Parts You Can Add Later
 If you want more visual variety or gameplay presentation, you can add actors as well as static meshes.  
@@ -144,7 +144,7 @@ However, they are not required for the first preview.
 - The **Y axis points forward**
 - The **pivot is at the center of the bottom face**
 
-![image](https://github.com/user-attachments/assets/a2e9ee9a-2ad1-4b21-a77d-9156b8ad770c)
+![image](images/BasePillar1.png)
 
 ### Torch (Pillar Light)
 - Spawned on walls
@@ -156,7 +156,7 @@ However, they are not required for the first preview.
 - The **X axis points forward**
 - The **pivot is at the center of the bottom face**, and it is generated on the **top face of the voxel**
 
-![BaseDoor-en](https://user-images.githubusercontent.com/23472415/221417671-29aae153-0b38-4193-86bd-c90db5320d5d.png)
+![BaseDoor-en](images/BaseDoor1.png)
 
 ## 7. Register Them in `Mesh set database`
 After creating the meshes, register them in the room and aisle `Mesh set database`.  
@@ -194,6 +194,7 @@ After registration, preview the dungeon from `Window > DungeonGenerator`.
 - Too many decorative actors are added before the basic parts are verified
 
 ## Read Next
+- [StaticMeshFitTool.en.md](StaticMeshFitTool-en)
 - [QuickStart.en.md](QuickStart-en)
 - [UDungeonMeshSetDatabase.en.md](UDungeonMeshSetDatabase-en)
 - [FDungeonMeshParts.en.md](FDungeonMeshParts-en)

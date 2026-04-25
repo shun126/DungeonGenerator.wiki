@@ -54,7 +54,7 @@
 - **中心は面の中央** にします
 - 物理オブジェクトの抜けを防ぐため、**ある程度の厚み** を付けます
 
-![BaseFloor-en](https://user-images.githubusercontent.com/23472415/221416052-59fd0cf2-23da-46ef-b47c-6f5f94b3b2a3.png)
+![BaseFloor-en](images/BaseFloor1.png)
 
 ### よくある失敗
 - 床メッシュが薄すぎて、キャラクターや物理オブジェクトが抜ける
@@ -73,7 +73,7 @@
 - **Y 軸方向が正面** になるようにします
 - **中心は底面中央** にします
 
-![BaseWall-en](https://user-images.githubusercontent.com/23472415/221416229-48cd01dd-6c57-43e2-ba5b-2863bd1b58b1.png)
+![BaseWall-en](images/BaseWall1.png)
 
 ### よくある失敗
 - 原点が中央ではなく、壁が前後にめり込む
@@ -91,7 +91,7 @@
 - **中心は底面中央** にします
 - 物理オブジェクトの抜けを防ぐため、**ある程度の厚み** を付けます
 
-![BaseRoof-en](https://user-images.githubusercontent.com/23472415/221416330-fc8422d9-0c92-453f-bb89-aaee501fc461.png)
+![BaseRoof-en](images/BaseRoof1.png)
 
 ### よくある失敗
 - 正面方向の認識が合っておらず、模様や勾配の向きがそろわない
@@ -110,7 +110,7 @@
 - **中心は 1 グリッドめの底面中央** にします
 - 物理オブジェクトの抜けを防ぐため、**ある程度の厚み** を付けます
 
-![BaseSlope-en](https://user-images.githubusercontent.com/23472415/221416133-13b2b7bf-67ca-47e7-90e1-7a09d104dccb.png)
+![BaseSlope-en](images/BaseSlope1.png)
 
 ### よくある失敗
 - 1 グリッドで 1 段上がる形にしてしまい、想定の勾配と合わない
@@ -125,13 +125,13 @@
 室内にスロープを生成するとき、中二階部分の床に別メッシュを使えます。  
 手すりを付ける場合は、**Y+ 側に取り付ける** 前提で作成してください。
 
-![image](https://github.com/user-attachments/assets/9a040114-b442-49a3-aff4-99335295d4ca)
+![image](images/BaseFloor2.png)
 
 ### 室内の階段・スロープ
 室内に生成するスロープは、通路用とは別のメッシュを使います。  
 室内では外側の形が一定ではないため、**両側に手すりを付ける** 前提で考えると作りやすくなります。
 
-![image](https://github.com/user-attachments/assets/7f3ac68a-e390-4784-8a05-1a920cf13e4e)
+![image](images/BaseSlope1.png)
 
 ## 6. 追加で用意できる Actor パーツ
 見た目や演出を増やしたいときは、StaticMesh だけでなく Actor も追加できます。  
@@ -142,7 +142,7 @@
 - **Y 軸方向が正面** になります
 - **中心は底面中央** にします
 
-![image](https://github.com/user-attachments/assets/a2e9ee9a-2ad1-4b21-a77d-9156b8ad770c)
+![image](images/BasePillar1.png)
 
 ### 松明（柱の照明）
 - 壁に Spawn されます
@@ -154,7 +154,7 @@
 - **Y 軸方向が正面** になります
 - **中心は底面中央** にし、**ボクセルの上面** に生成されます
 
-![BaseDoor-en](https://user-images.githubusercontent.com/23472415/221417671-29aae153-0b38-4193-86bd-c90db5320d5d.png)
+![BaseDoor-en](images/BaseDoor1.png)
 
 ## 7. Mesh Set Database に登録する
 メッシュを作ったら、部屋用 / 通路用の `Mesh set database` に登録します。  
@@ -192,6 +192,7 @@
 - 最初から装飾や Actor を増やしすぎて、基本パーツの問題を見つけにくくなる
 
 ## 次に読む
+- [StaticMeshFitTool.ja.md](StaticMeshFitTool-ja)
 - [QuickStart.ja.md](QuickStart-ja)
 - [UDungeonMeshSetDatabase.ja.md](UDungeonMeshSetDatabase-ja)
 - [FDungeonMeshParts.ja.md](FDungeonMeshParts-ja)

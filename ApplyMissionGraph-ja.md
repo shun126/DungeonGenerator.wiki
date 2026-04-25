@@ -58,7 +58,7 @@ MissionGraph を使うときは、`MergeRooms` と通常の通路複雑化設定
 `ADungeonRoomSensorBase` を継承した Blueprint を使う場合は、  
 必要に応じて `SpawnKeyActor` と `SpawnUniqueKeyActor` を設定してください。
 
-![DungeonRoomSensor](https://github.com/user-attachments/assets/6d8c1554-b8a5-48e4-a972-4cb85d2052d7)
+![DungeonRoomSensor](image/DungeonRoomSensor1.png)
 
 ![](./images/MissionGraph2.png)
 

@@ -55,7 +55,7 @@ Create a Blueprint door derived from `DungeonDoorBase`, then register it in `Doo
 Keys and unique keys are handled on the room side using MissionGraph data.  
 If you are using a Blueprint derived from `ADungeonRoomSensorBase`, set `SpawnKeyActor` and `SpawnUniqueKeyActor` as needed.
 
-![DungeonRoomSensor](https://github.com/user-attachments/assets/6d8c1554-b8a5-48e4-a972-4cb85d2052d7)
+![DungeonRoomSensor](image/DungeonRoomSensor1.png)
 
 ![](./images/MissionGraph2.png)
 

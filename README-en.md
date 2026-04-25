@@ -16,6 +16,8 @@ If you want to build the visuals with your own meshes, reading the **mesh prepar
 ## Improve Visuals
 - [PrepareMeshParts.en.md](PrepareMeshParts-en)  
   The starting point for using your own meshes. It explains the minimum floor, wall, roof, and slope setup, along with orientation, pivot, and validation tips.
+- [StaticMeshFitTool.en.md](StaticMeshFitTool-en)  
+  Check selected Static Mesh assets against the Dungeon Generator grid and generate fitted copies.
 - [UDungeonMeshSetDatabase.en.md](UDungeonMeshSetDatabase-en)  
   Manage visual themes such as floors, walls, roofs, and chandeliers.
 - [FDungeonMeshParts.en.md](FDungeonMeshParts-en)  
@@ -65,8 +67,9 @@ If you want to build the visuals with your own meshes, reading the **mesh prepar
   Start here if you want the fastest path to a working dungeon.
 - [PrepareMeshParts.en.md](PrepareMeshParts-en)  
   Read this next if you want to start building your own floor, wall, roof, and slope meshes.
+- [StaticMeshFitTool.en.md](StaticMeshFitTool-en)  
+  Read this next if you want to check existing Static Mesh sizes or generate grid-fitted copies.
 - [ADungeonGenerateActor.en.md](ADungeonGenerateActor-en)  
   Read this next if you want to generate dungeons in-game from a level.
 - [UDungeonGenerateParameter.en.md](UDungeonGenerateParameter-en)  
   Read this next if you want a full overview of the main generation settings.
-
